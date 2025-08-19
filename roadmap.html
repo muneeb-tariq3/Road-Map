@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Frontend Roadmap – Sections</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    /* === Base Styles === */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      transition: background 0.4s ease, color 0.4s ease;
+    }
+    body.dark { background-color: #121212; color: #f1f1f1; }
+    body.light { background-color: #ffffff; color: #222; }
+
+    header {
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1f1f1f;
+      color: white;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    header nav a:hover { color: #00cec9; }
+
+    .toggle-btn {
+      padding: 0.6rem 1rem;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    body.dark .toggle-btn { background: white; color: black; }
+    body.light .toggle-btn { background: black; color: white; }
+    .toggle-btn:hover { transform: scale(1.05); opacity: 0.9; }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      margin-bottom: 4rem;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      transition: all 0.35s ease;
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    iframe {
+      width: 100%;
+      height: 280px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 1rem;
+      transition: transform 0.3s ease;
+    }
+    iframe:hover { transform: scale(1.02); }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    section:hover h2 { color: #00cec9; }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      font-size: 0.95rem;
+      margin: 0.5rem 0 1.2rem 1rem;
+      line-height: 1.6;
+    }
+    ul li {
+      margin: 0.3rem 0;
+      transition: color 0.3s ease;
+    }
+    section:hover ul li { color: #0984e3; }
+
+    /* Home Section */
+    #home {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: linear-gradient(135deg, #0984e3, #6c5ce7);
+      color: white;
+      border-radius: 12px;
+      margin-bottom: 4rem;
+    }
+    #home h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    #home p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* Hidden Sections */
+    .hidden { display: none; }
+  </style>
+</head>
+<body class="dark">
+  <header>
+    <h1>Frontend Roadmap</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JavaScript</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleSections()">Show Roadmap</button>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home">
+      <h1>🚀 Welcome to Frontend Roadmap</h1>
+      <p>
+        This roadmap will guide you through the essential skills every frontend
+        developer needs: <strong>HTML</strong> for structure, <strong>CSS</strong> for styling,
+        and <strong>JavaScript</strong> for interactivity.
+      </p>
+    </section>
+
+    <!-- HTML Section -->
+    <section id="html" class="hidden">
+      <h2>📘 HTML Basics</h2>
+      <p>Learn the foundation of web development with HTML. It provides the structure of your website.</p>
+      <ul>
+        <li>Structure of HTML</li>
+        <li>Common tags</li>
+        <li>HTML Forms & Inputs</li>
+      </ul>
+      <iframe src="https://www.youtube.com/embed/HcOc7P5BMi4?mute=1&playsinline=1" allowfullscreen></iframe>
+    </section>
+
+    <!-- CSS Section -->
+    <section id="css" class="hidden">
+      <h2>🎨 CSS Styling</h2>
+      <p>CSS makes your websites beautiful and responsive. Master layouts, colors, and animations.</p>
+      <ul>
+        <li>Selectors, Colors, Fonts</li>
+        <li>Flexbox & Grid</li>
+        <li>Responsive Design</li>
+      </ul>
+      <iframe src="https://www.youtube.com/embed/ESnrn1kAD4E?mute=1&playsinline=1" allowfullscreen></iframe>
+    </section>
+
+    <!-- JavaScript Section -->
+    <section id="js" class="hidden">
+      <h2>⚙️ JavaScript Logic</h2>
+      <p>JavaScript makes your sites interactive. From handling clicks to fetching data, it brings websites to life.</p>
+      <ul>
+        <li>Variables & Functions</li>
+        <li>DOM Manipulation</li>
+        <li>Event Handling</li>
+      </ul>
+      <iframe src="https://www.youtube.com/embed/ER9SspLe4Hg?mute=1&playsinline=1" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <script>
+    /* Theme Toggle */
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      document.body.classList.toggle("light");
+    }
+
+    /* Sections Toggle */
+    let sectionsVisible = false;
+    function toggleSections() {
+      sectionsVisible = !sectionsVisible;
+      document.querySelectorAll("#html, #css, #js").forEach(sec => {
+        sec.classList.toggle("hidden", !sectionsVisible);
+      });
+
+      // Update button text
+      document.querySelector(".toggle-btn").textContent = sectionsVisible ? "Hide Roadmap" : "Show Roadmap";
+    }
+  </script>
+</body>
+</html>
